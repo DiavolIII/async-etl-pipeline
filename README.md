@@ -1,4 +1,4 @@
-s<div align="center">
+<div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:ff003c,100:000000&height=200&section=header&text=Async%20ETL%20Pipeline&fontSize=60&fontColor=ffd700&animation=twinkling&fontAlignY=40&desc=Python%20%7C%20FastAPI%20%7C%20PostgreSQL%20%7C%20React&descAlignY=60&descSize=20" />
 </div>
 
